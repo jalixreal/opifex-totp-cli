@@ -1,0 +1,24 @@
+{
+  "name": "opifex-totp-cli",
+  "version": "1.0.0",
+  "description": "OPİFEX TOTP CLI - Google Authenticator uyumlu (RFC 6238) 6 haneli 2FA tek kullanımlık kod üreten terminal aracı",
+  "main": "opifex_totp.js",
+  "bin": {
+    "opifex-totp-cli": "./opifex_totp.js"
+  },
+  "scripts": {
+    "start": "node opifex_totp.js"
+  },
+  "keywords": [
+    "2fa",
+    "totp",
+    "authenticator",
+    "security",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
